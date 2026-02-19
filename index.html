@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Page</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVIGATION */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    width: 90%;
+    margin: auto;
+    max-width: 1200px;
+    position: relative;
+}
+
+.logo {
+    font-size: 50px;
+    margin: 0;
+}
+
+/* Hide checkbox */
+#menu-toggle {
+    display: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    color: hsl(236, 13%, 42%);
+}
+
+/* HAMBURGER */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: black;
+    transition: 0.3s;
+}
+
+/* MAIN SECTION */
+
+.main-body {
+    display: flex;
+    gap: 30px;
+    width: 90%;
+    margin: 30px auto;
+    max-width: 1200px;
+}
+
+/* LEFT BIG IMAGE SECTION */
+
+.image {
+    flex: 2;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+}
+
+.words {
+    display: flex;
+    gap: 40px;
+    margin-top: 25px;
+}
+
+.bright {
+    flex: 1;
+    font-size: 45px;
+    font-weight: 800;
+}
+
+.right-text {
+    flex: 1;
+}
+
+.dive {
+    font-size: 16px;
+    color: hsl(236, 13%, 42%);
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 20px;
+    height: 45px;
+    width: 180px;
+    background-color: hsl(5, 85%, 63%);
+    border: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+/* RIGHT SIDEBAR */
+
+.left {
+    flex: 1;
+    background-color: hsl(240, 100%, 5%);
+    color: white;
+    padding: 20px;
+}
+
+.new {
+    color: hsl(35, 77%, 62%);
+    font-size: 35px;
+    margin-top: 0;
+}
+
+.left h3 {
+    margin-bottom: 5px;
+}
+
+.news {
+    color: hsl(233, 8%, 79%);
+    font-size: 14px;
+}
+
+hr {
+    border: 1px solid hsl(233, 8%, 79%);
+    margin: 20px 0;
+}
+
+/* THREE ARTICLES */
+
+.three-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.three-box {
+    display: flex;
+    gap: 15px;
+    flex: 1;
+}
+
+.three-box img {
+    width: 100px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.three-box h1 {
+    color: hsl(5, 85%, 63%);
+    margin: 0;
+}
+
+.three-box h2 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.three-box p {
+    color: hsl(236, 13%, 42%);
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .main-body {
+        flex-direction: column;
+    }
+
+    .words {
+        flex-direction: column;
+    }
+
+    .three-container {
+        flex-direction: column;
+    }
+
+    /* MOBILE NAV */
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        flex-direction: column;
+        background-color: white;
+        width: 220px;
+        padding: 20px;
+        gap: 20px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    /* Show menu when checked */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+
+    <h1 class="logo">w.</h1>
+
+    <!-- Hidden Checkbox -->
+    <input type="checkbox" id="menu-toggle">
+
+    <!-- Hamburger -->
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <!-- Nav Links -->
+    <ul class="nav-links">
+        <li>Home</li>
+        <li>New</li>
+        <li>Popular</li>
+        <li>Trending</li>
+        <li>Categories</li>
+    </ul>
+
+</div>
+
+<div class="main-body">
+
+    <div class="image">
+        <img src="./assets/images/image-web-3-desktop.jpg" alt="">
+        <div class="words">
+            <p class="bright">The Bright Future of Web 3.0?</p>
+
+            <div class="right-text">
+                <p class="dive">
+                    We dive into the next evolution of the web that claims to put 
+                    the power of the platforms back into the hands of the people. 
+                    But is it really fulfilling its promise?
+                </p>
+                <button>READ MORE</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="left">
+        <h2 class="new">New</h2>
+
+        <h3>Hydrogen VS Electric Cars</h3>
+        <p class="news">Will hydrogen-fueled cars ever catch up to EVs?</p>
+        <hr>
+
+        <h3>The Downsides of AI Artistry</h3>
+        <p class="news">What are the possible adverse effects of on-demand AI image generation?</p>
+        <hr>
+
+        <h3>Is VC Funding Drying Up?</h3>
+        <p class="news">Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+    </div>
+
+</div>
+
+<div class="three-container">
+
+    <div class="three-box">
+        <img src="./assets/images/image-retro-pcs.jpg" alt="">
+        <div>
+            <h1>01</h1>
+            <h2>Reviving Retro PCs</h2>
+            <p>What happens when old PCs are given modern upgrades?</p>
+        </div>
+    </div>
+
+    <div class="three-box">
+        <img src="./assets/images/image-top-laptops.jpg" alt="">
+        <div>
+            <h1>02</h1>
+            <h2>Top 10 Laptops of 2022</h2>
+            <p>Our best picks for various needs and budgets.</p>
+        </div>
+    </div>
+
+    <div class="three-box">
+        <img src="./assets/images/image-gaming-growth.jpg" alt="">
+        <div>
+            <h1>03</h1>
+            <h2>The Growth of Gaming</h2>
+            <p>How the pandemic has sparked fresh opportunities.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
